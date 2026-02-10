@@ -1,2 +1,3 @@
 Git Version
 This is the detailes page
+Bug Fix Applied
